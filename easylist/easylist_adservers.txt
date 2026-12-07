@@ -1539,6 +1539,7 @@
 ||61e564cc00.com^
 ||61edd03ae1.com^
 ||61fe2d132b.com^
+||623lqc2kjm3kwwtn57.cfd^
 ||625f17x2om143k.cfd^
 ||62a53367c9.com^
 ||62a77005fb.com^
