@@ -3104,6 +3104,7 @@
 ||ad-delivery.net^
 ||ad-flow.com^
 ||ad-m.asia^
+||ad-m.net^
 ||ad-mapps.com^
 ||ad-maven.com^
 ||ad-recommend.com^
@@ -22312,6 +22313,7 @@
 ||fowlsgum.com^
 ||foxlikecometot.org^
 ||foxpush.io^
+||foxtbkmussqnq.online^
 ||foxtlytvs.com^
 ||foxwelcwipthd.space^
 ||foxwvfkyfhwjp.com^
